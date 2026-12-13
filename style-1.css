@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #222;
+}
+
+header {
+    background: #092b62;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #e9c56a;
+    margin-top: 10px;
+}
+
+nav {
+    background: white;
+    padding: 16px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #092b62;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c49a35;
+}
+
+.hero {
+    background: linear-gradient(135deg, #092b62, #174b91);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.hero .tagline {
+    color: #e9c56a;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #092b62;
+    margin-bottom: 25px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-bottom: 4px solid #d2ad52;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: #092b62;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #092b62;
+    color: white;
+    padding: 30px 15px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 18px;
+    background: #168b50;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
